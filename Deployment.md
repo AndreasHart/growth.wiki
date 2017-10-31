@@ -1,7 +1,9 @@
 ###Deployment
+
 Make sure you have access to the command line on ubuntu ec2 instance.
 
 ##install Dependancies
+
 sudo apt-get install build-essential golang golang-go git
 curl https://glide.sh/get | sh
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
@@ -12,8 +14,13 @@ sudo apt-get install glide
 glide up
 
 ##Set GOPATH
+
 vi .profile 
 add export GOPATH = $HOME/go
 
-##
+##Clone app
+
+Clone from github
+
+## Serve
 
